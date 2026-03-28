@@ -1,4 +1,4 @@
-import { PRIORITIES } from "../common/constants/task.constants";
+import { PRIORITIES } from "../../common/constants/task.constants";
 
 interface PriorityBadgeProps {
     priority: string;

@@ -11,6 +11,7 @@ export interface Task {
     priority: string;
     tags: string[];
     project: string;
+    col: string;
 }
 
 export interface TaskCardProps {
