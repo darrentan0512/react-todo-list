@@ -1,7 +1,7 @@
 import React from 'react';
 import PriorityBadge from './PriorityBadge';
 import Tag from './Tag';
-import { isOverdue, fmtDate } from '../common/utils/date.utils';
+import { isOverdue, fmtDate } from '../../common/utils/date.utils';
 export interface Task {
     id: string | number;
     title: string;
